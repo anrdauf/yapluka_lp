@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Custom Font */
+@font-face {
+  font-family: 'Gliker';
+  src: url('/fonts/gliker-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ===== Scroll reveal bidirectionnel ===== */
 .reveal {
   opacity: 0;
