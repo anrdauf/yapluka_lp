@@ -149,7 +149,7 @@ export default function App() {
                     <span className="relative inline-flex rounded-full h-3 w-3 bg-orange-500"></span>
                   </span>
                 </span>
-                <span className="text-gray-700 font-medium">
+                <span className="text-gray-700 font-medium" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
                   Import depuis Instagram, TikTok, Facebook, YouTube
                 </span>
                 <div className="flex gap-2 ml-2">
