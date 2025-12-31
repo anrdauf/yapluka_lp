@@ -192,7 +192,7 @@ export default function App() {
               <div className="absolute -z-10 top-1/2 right-1/2 md:right-0 md:translate-x-1/4 -translate-y-1/2 w-[350px] md:w-[500px] h-[350px] md:h-[500px] bg-orange-200/40 blur-3xl rounded-full"></div>
 
               <img
-                src="/mockup.svg"
+                src="/mockup.png"
                 alt="Aperçu de l'application Yapluka"
                 className="w-[120%] md:w-[100%] h-auto object-contain drop-shadow-xl"
                 loading="eager"
