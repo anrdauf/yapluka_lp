@@ -32,7 +32,7 @@ function NavBar({
           <div className="h-16 md:h-20 flex items-center justify-between">
             {/* Logo */}
             <a href="/" className="flex items-center gap-2">
-              <img src="/logo_header_yapluka.png" alt="Yapluka" className="h-12 md:h-16 w-auto transition-transform duration-300 hover:scale-110" />
+              <img src="/logo_header_yapluka.png" alt="Yapluka" className="h-10 sm:h-12 md:h-16 w-auto transition-transform duration-300 hover:scale-110" />
             </a>
 
             {/* Menu desktop (vide) */}
@@ -64,7 +64,7 @@ function NavBar({
                 <img
                   src="/badges/Appstore2.png"
                   alt="Disponible sur l’App Store"
-                  className="h-9 w-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
+                  className="h-8 sm:h-9 w-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
                 />
               </a>
             </div>
@@ -101,7 +101,7 @@ function NavBar({
               <img
                 src="/badges/Appstore2.png"
                 alt="Disponible sur l’App Store"
-                className="h-11 w-auto mx-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
+                className="h-10 sm:h-11 w-auto mx-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
               />
             </a>
           </div>
@@ -138,11 +138,11 @@ export default function App() {
 
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-t from-orange-50 to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 md:py-16">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             {/* Colonne gauche : texte */}
             <div className="reveal">
-              <div className="inline-flex items-center gap-3 px-5 py-3 border border-black/30 rounded-full text-sm mb-6 shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
+              <div className="inline-flex items-center gap-2 sm:gap-3 px-3 sm:px-5 py-2 sm:py-3 border border-black/30 rounded-full text-xs sm:text-sm mb-4 sm:mb-6 shadow-md hover:shadow-lg transition-all duration-300 hover:scale-105">
                 <span className="flex items-center justify-center">
                   <span className="relative flex h-3 w-3">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
@@ -152,21 +152,21 @@ export default function App() {
                 <span className="text-gray-700 font-medium" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
                   Import depuis Instagram, TikTok, Facebook, YouTube
                 </span>
-                <div className="flex gap-2 ml-2">
-                  <img src="/integrations/instagram.svg" alt="Instagram" className="h-4 w-4 opacity-70" />
-                  <img src="/integrations/tiktok.svg" alt="TikTok" className="h-4 w-4 opacity-70" />
-                  <img src="/integrations/facebook.svg" alt="Facebook" className="h-4 w-4 opacity-70" />
-                  <svg className="h-4 w-4 opacity-70" viewBox="0 0 24 24" fill="#FF0000">
+                <div className="flex gap-1 sm:gap-2 ml-1 sm:ml-2">
+                  <img src="/integrations/instagram.svg" alt="Instagram" className="h-3 w-3 sm:h-4 sm:w-4 opacity-70" />
+                  <img src="/integrations/tiktok.svg" alt="TikTok" className="h-3 w-3 sm:h-4 sm:w-4 opacity-70" />
+                  <img src="/integrations/facebook.svg" alt="Facebook" className="h-3 w-3 sm:h-4 sm:w-4 opacity-70" />
+                  <svg className="h-3 w-3 sm:h-4 sm:w-4 opacity-70" viewBox="0 0 24 24" fill="#FF0000">
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
                   </svg>
                 </div>
               </div>
 
-              <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight" style={{ fontFamily: "'Gliker', sans-serif" }}>
+              <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight" style={{ fontFamily: "'Gliker', sans-serif" }}>
                 Toutes vos recettes au même endroit
               </h1>
 
-              <p className="text-xl text-gray-600 mb-8" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
+              <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 sm:mb-8" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
                 Importez, organisez et cuisinez vos recettes préférées depuis vos réseaux sociaux favoris en un clic.
               </p>
 
@@ -181,20 +181,20 @@ export default function App() {
                 <img
                   src="/badges/Appstore2.png"
                   alt="Disponible sur l’App Store"
-                  className="h-12 w-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
+                  className="h-11 sm:h-12 w-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
                 />
               </a>
             </div>
 
             {/* Colonne droite : image seule, sans fond blanc */}
-            <div className="relative reveal flex justify-center md:justify-end">
+            <div className="relative reveal flex justify-center md:justify-end mt-8 md:mt-0">
               {/* halo orangé subtil */}
-              <div className="absolute -z-10 top-1/2 right-1/2 md:right-0 md:translate-x-1/4 -translate-y-1/2 w-[350px] md:w-[500px] h-[350px] md:h-[500px] bg-orange-200/40 blur-3xl rounded-full"></div>
+              <div className="absolute -z-10 top-1/2 right-1/2 md:right-0 md:translate-x-1/4 -translate-y-1/2 w-[250px] sm:w-[350px] md:w-[500px] h-[250px] sm:h-[350px] md:h-[500px] bg-orange-200/40 blur-3xl rounded-full"></div>
 
               <img
                 src="/mockup.png"
                 alt="Aperçu de l'application Yapluka"
-                className="w-[120%] md:w-[100%] h-auto object-contain drop-shadow-xl"
+                className="w-[90%] sm:w-[100%] md:w-[100%] max-w-[500px] h-auto object-contain drop-shadow-xl"
                 loading="eager"
               />
             </div>
@@ -203,12 +203,12 @@ export default function App() {
       </section>
 
         {/* FOOTER */}
-<footer className="bg-black pt-12 pb-8">
-  <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+<footer className="bg-black pt-8 sm:pt-12 pb-8">
+  <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
     {/* Left Section: Logo, Subtitle, Badges */}
     <div className="flex flex-col gap-4">
       <div className="flex items-center gap-2">
-        <img src="/logo_header_yapluka_blanc.png" alt="Yapluka" className="h-9 w-auto" />
+        <img src="/logo_header_yapluka_blanc.png" alt="Yapluka" className="h-8 sm:h-9 w-auto" />
       </div>
       <p className="text-sm text-gray-400 mt-2">Télécharge Yapluka</p>
       <div className="flex flex-col lg:flex-row gap-2">
@@ -222,15 +222,15 @@ export default function App() {
           <img 
             src="/badges/Appstore2.png" 
             alt="Télécharger sur l'App Store" 
-            className="h-[41px] w-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
+            className="h-[38px] sm:h-[41px] w-auto hover:opacity-90 hover:scale-105 transition-all duration-300"
           />
         </a>
       </div>
     </div>
 
     {/* Legal Links */}
-    <div>
-      <h3 className="text-base font-semibold text-white mb-4">Légal</h3>
+    <div className="mt-6 sm:mt-0">
+      <h3 className="text-base font-semibold text-white mb-3 sm:mb-4">Légal</h3>
       <ul className="space-y-2">
         <li>
           <a href="/confidentialite" className="text-sm text-gray-400 hover:text-white transition">Politique de confidentialité</a>
@@ -242,8 +242,8 @@ export default function App() {
     </div>
 
     {/* Company Links */}
-    <div>
-      <h3 className="text-base font-semibold text-white mb-4">Société</h3>
+    <div className="mt-6 md:mt-0 col-span-1 sm:col-span-2 md:col-span-1">
+      <h3 className="text-base font-semibold text-white mb-3 sm:mb-4">Société</h3>
       <ul className="space-y-2">
         <li>
           <a href="mailto:contact@yapuka.app" className="text-sm text-gray-400 hover:text-white transition">Contact</a>
