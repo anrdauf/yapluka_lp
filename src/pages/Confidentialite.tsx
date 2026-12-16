@@ -12,7 +12,7 @@ export default function Confidentialite() {
         <h2 className="text-2xl font-semibold mt-8 mb-3">1. Responsable du traitement</h2>
         <p className="mb-4">
           Les données sont collectées et traitées par VISI’BOOST, éditeur de l’application YAPUKA.  
-          📩 Contact : <a href="mailto:contact@yapuka.app" className="text-orange-600 hover:underline">contact@yapuka.app</a>
+          📩 Contact : <a href="mailto:contact@yapluka.app" className="text-orange-600 hover:underline">contact@yapluka.app</a>
         </p>
   
         <h2 className="text-2xl font-semibold mt-8 mb-3">2. Données collectées</h2>
@@ -53,7 +53,7 @@ export default function Confidentialite() {
           Conformément au RGPD, vous disposez d’un droit d’accès, de rectification, de suppression et de portabilité
           de vos données personnelles.  
           Vous pouvez exercer ces droits à tout moment en écrivant à :
-          <a href="mailto:contact@yapuka.app" className="text-orange-600 hover:underline"> contact@yapuka.app</a>.
+          <a href="mailto:contact@yapluka.app" className="text-orange-600 hover:underline"> contact@yapluka.app</a>.
         </p>
   
         <h2 className="text-2xl font-semibold mt-8 mb-3">7. Cookies</h2>
@@ -71,7 +71,7 @@ export default function Confidentialite() {
         <h2 className="text-2xl font-semibold mt-8 mb-3">9. Contact</h2>
         <p>
           Pour toute question relative à cette politique :  
-          📩 <a href="mailto:contact@yapuka.app" className="text-orange-600 hover:underline">contact@yapuka.app</a>
+          📩 <a href="mailto:contact@yapluka.app" className="text-orange-600 hover:underline">contact@yapluka.app</a>
         </p>
       </div>
     );

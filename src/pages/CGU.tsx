@@ -52,8 +52,8 @@ export default function CGU() {
           </p>
           <p>
             <strong>Contact :</strong>{" "}
-            <a href="mailto:contact@yapuka.app" className="underline">
-              contact@yapuka.app
+            <a href="mailto:contact@yapluka.app" className="underline">
+              contact@yapluka.app
             </a>
           </p>
         </div>
@@ -190,7 +190,7 @@ export default function CGU() {
           </p>
           <p>
             Les utilisateurs peuvent exercer leurs droits (accès, suppression, portabilité) en écrivant à&nbsp;:
-            <a href="mailto:contact@yapuka.app" className="underline"> contact@yapuka.app</a>.
+            <a href="mailto:contact@yapluka.app" className="underline"> contact@yapluka.app</a>.
           </p>
           <p>
             Pour plus d’informations, voir notre <strong>Politique de Confidentialité</strong>.
@@ -219,7 +219,7 @@ export default function CGU() {
           <h2>11. Résiliation</h2>
           <p>
             L’utilisateur peut supprimer son compte à tout moment depuis l’application ou en écrivant à&nbsp;
-            <a href="mailto:contact@yapuka.app" className="underline">contact@yapuka.app</a>.
+            <a href="mailto:contact@yapluka.app" className="underline">contact@yapluka.app</a>.
             VISI’BOOST se réserve le droit de suspendre ou de supprimer un compte en cas de non-respect des présentes Conditions.
           </p>
         </section>
@@ -246,7 +246,7 @@ export default function CGU() {
           <p>
             Pour toute question relative à ces Conditions ou au service YAPUKA&nbsp;:
             <br />
-            📩 <a href="mailto:contact@yapuka.app" className="underline">contact@yapuka.app</a>
+            📩 <a href="mailto:contact@yapluka.app" className="underline">contact@yapluka.app</a>
             <br />
             📍 Éditeur : VISI’BOOST, France.
           </p>

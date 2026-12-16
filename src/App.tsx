@@ -246,7 +246,7 @@ export default function App() {
       <h3 className="text-base font-semibold text-white mb-3 sm:mb-4">Société</h3>
       <ul className="space-y-2">
         <li>
-          <a href="mailto:contact@yapuka.app" className="text-sm text-gray-400 hover:text-white transition">Contact</a>
+          <a href="mailto:contact@yapluka.app" className="text-sm text-gray-400 hover:text-white transition">Contact</a>
         </li>
       </ul>
     </div>

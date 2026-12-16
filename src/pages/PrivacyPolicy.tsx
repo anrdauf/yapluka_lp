@@ -124,7 +124,7 @@ export default function PrivacyPolicy() {
               <li><strong>Droit d'opposition :</strong> vous pouvez vous opposer au traitement de vos données</li>
             </ul>
             <p className="mb-4">
-              Pour exercer ces droits, contactez-nous à : <a href="mailto:contact@yapuka.app" className="text-orange-600 hover:underline">contact@yapuka.app</a>
+              Pour exercer ces droits, contactez-nous à : <a href="mailto:contact@yapluka.app" className="text-orange-600 hover:underline">contact@yapluka.app</a>
             </p>
           </section>
 
@@ -141,8 +141,8 @@ export default function PrivacyPolicy() {
             </p>
             <div className="bg-white border border-orange-200 rounded-xl p-6 shadow-sm">
               <p className="text-lg font-semibold text-orange-700 mb-2">📩 Email :</p>
-              <a href="mailto:contact@yapuka.app" className="text-orange-600 hover:underline">
-                contact@yapuka.app
+              <a href="mailto:contact@yapluka.app" className="text-orange-600 hover:underline">
+                contact@yapluka.app
               </a>
               <p className="mt-4 text-lg font-semibold text-orange-700 mb-2">📍 Éditeur :</p>
               <p>VISI'BOOST, France</p>
