@@ -15,7 +15,7 @@ export default function Confidentialite() {
       resume={{
         titre: "L'essentiel",
         points: [
-          "Pas de compte à créer : ni email obligatoire, ni mot de passe.",
+          "Pas de compte obligatoire. Tu peux relier l'app à ton compte Apple ou Google pour retrouver tes recettes sur un autre téléphone.",
           "Aucune publicité dans l'app, et nous ne vendons pas tes données.",
           "Une intelligence artificielle, celle d'OpenAI, lit les liens et les photos que tu importes pour en tirer la recette.",
           "Depuis la version 2.0, Meta et TikTok nous aident à savoir si nos propres publicités fonctionnent. Tu peux couper cette mesure dans l'app.",
@@ -32,12 +32,14 @@ export default function Confidentialite() {
           contenu: (
             <Liste points={[
               <><strong>Un identifiant technique</strong>, créé au hasard à la première ouverture. Il relie tes recettes et ton abonnement à ton iPhone. Ce n'est ni ton nom, ni ton email.</>,
+              <><strong>Ta connexion Apple ou Google</strong>, seulement si tu la choisis : un identifiant de connexion et ton email (Apple te permet de le masquer). Google transmet aussi ton nom et ta photo de profil. Nous ne recevons jamais ton mot de passe.</>,
               <><strong>Ce que tu enregistres</strong> : recettes, livres, notes, planning, liste de courses, réglages, réponses aux questions d'accueil, et ton prénom si tu le donnes.</>,
               <><strong>Les liens que tu importes</strong>, avec le contenu public de la page ou de la vidéo : texte, image, son si besoin, nom et photo de l'auteur.</>,
               <><strong>Les photos de recettes que tu scannes.</strong> Elles sont envoyées pour être lues. La première est gardée comme image de la recette, à une adresse web impossible à deviner. Les autres ne sont pas gardées.</>,
               <><strong>Ta photo de profil</strong>, qui reste sur ton téléphone.</>,
               <><strong>Ton abonnement</strong> : formule, dates, état et numéro de transaction Apple. Nous n'avons jamais accès à ta carte bancaire.</>,
               <><strong>Ton usage de l'app</strong> : écrans ouverts, actions, version de l'app et du système, langue et fuseau horaire. Ces informations sont reliées à ton identifiant technique.</>,
+              <><strong>Une empreinte de ton adresse IP</strong>, quand l'app déclare ton téléphone ou relie ton compte. Elle sert à bloquer les abus et ne permet pas de lire l'adresse. Elle ne sert plus après un jour.</>,
               <><strong>Un jeton de notification</strong>, si tu acceptes les notifications.</>,
               <><strong>Tes messages</strong>, quand tu nous écris depuis l'app, avec ton email si tu le donnes.</>,
               <><strong>L'origine de ton installation</strong>, si tu viens d'une de nos publicités.</>,
@@ -48,7 +50,7 @@ export default function Confidentialite() {
           titre: "Pourquoi, et sur quelle base légale",
           contenu: (
             <Tableau colonnes={["Pourquoi", "Base légale"]} lignes={[
-              ["Faire fonctionner l'app : importer, ranger, planifier, synchroniser, gérer l'abonnement", "Le contrat entre toi et nous"],
+              ["Faire fonctionner l'app : importer, ranger, planifier, synchroniser, relier ton compte, gérer l'abonnement", "Le contrat entre toi et nous"],
               ["Répondre à tes messages", "Notre intérêt légitime à t'aider"],
               ["Comprendre l'usage, corriger les bugs, éviter les abus", "Notre intérêt légitime à améliorer et protéger l'app"],
               ["T'envoyer des notifications", "Ton accord, demandé par iOS"],
@@ -63,12 +65,13 @@ export default function Confidentialite() {
             <>
               <p>Ils reçoivent seulement ce qui sert à leur rôle.</p>
               <Tableau colonnes={["Prestataire", "Rôle et données", "Lieu"]} lignes={[
-                ["Supabase", "Base de données et images de recettes", "Paris, France"],
+                ["Supabase", "Base de données, connexion à ton compte et images de recettes", "Paris, France"],
                 ["Hostinger", "Serveur qui traite les imports et les scans", "États-Unis"],
                 ["OpenAI", "Lit le contenu des liens et les photos pour en tirer la recette. Nous ne lui envoyons pas ton identifiant", "États-Unis"],
                 ["Apify", "Récupère certaines publications publiques à partir du lien importé", "Union européenne et États-Unis"],
                 ["Pexels", "Fournit une photo d'illustration à partir du nom du plat", "Peut être hors Union européenne"],
-                ["Apple", "Paiements, notifications, origine des installations venues d'Apple Ads", "Union européenne et États-Unis"],
+                ["Apple", "Paiements, notifications, connexion avec Apple si tu la choisis, origine des installations venues d'Apple Ads", "Union européenne et États-Unis"],
+                ["Google", "Connexion avec Google, si tu la choisis", "Union européenne et États-Unis"],
                 ["Meta et TikTok", "Mesure de nos publicités (section 5)", "Union européenne et autres pays"],
                 ["Expo", "Mises à jour de l'app", "États-Unis"],
                 ["Vercel et Google Fonts", "Hébergement et polices de ce site", "Union européenne et États-Unis"],
@@ -96,7 +99,8 @@ export default function Confidentialite() {
           titre: "Combien de temps, et comment tout supprimer",
           contenu: (
             <>
-              <p>Tes données restent tant que ton compte existe. Pour le supprimer : <strong>Profil › Paramètres › Supprimer mon compte</strong>. L'effacement est immédiat : profil, livres, planning, courses, notes, réglages, historique d'usage et état d'abonnement.</p>
+              <p>Tes données restent tant que ton compte existe. Pour le supprimer : <strong>Profil › Paramètres › Supprimer mon compte</strong>. Sur ton téléphone, l'effacement est immédiat. Sur nos serveurs, il est fait sous 30 jours : profil, livres, planning, courses, notes, réglages, historique d'usage, état d'abonnement, et ta connexion Apple ou Google.</p>
+              <p>Si ton compte est relié à Apple ou Google, te reconnecter avant l'effacement annule ta demande.</p>
               <p>Les fiches recettes et leurs images restent dans notre base, sans lien avec toi, car une même recette peut servir à plusieurs personnes. Si tu veux aussi faire retirer une recette que tu as écrite ou une photo que tu as scannée, écris-nous à {EMAIL} avant de supprimer ton compte.</p>
               <p>Supprimer ton compte n'arrête pas un abonnement en cours. Il se résilie dans les réglages de ton compte Apple.</p>
             </>
