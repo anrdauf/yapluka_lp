@@ -202,7 +202,7 @@ export default function TermsOfUse() {
                 contact@yapluka.app
               </a>
               <p className="mt-4 text-lg font-semibold text-orange-700 mb-2">📍 Éditeur :</p>
-              <p>VISI'BOOST, France</p>
+              <p>Clario Labs, France</p>
             </div>
           </section>
         </div>

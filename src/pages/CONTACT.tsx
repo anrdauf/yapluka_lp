@@ -14,7 +14,7 @@ export default function Contact() {
           </a>
   
           <p className="mt-4 text-lg font-semibold text-orange-700">📍 Adresse :</p>
-          <p>VISI’BOOST, France</p>
+          <p>Clario Labs, France</p>
         </div>
   
         <p className="mt-8 text-sm text-gray-500">

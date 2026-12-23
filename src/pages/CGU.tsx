@@ -48,7 +48,7 @@ export default function CGU() {
 
         <div className="mt-6 text-sm text-gray-700 space-y-1">
           <p>
-            <strong>Éditeur :</strong> VISI’BOOST
+            <strong>Éditeur :</strong> Clario Labs
           </p>
           <p>
             <strong>Contact :</strong>{" "}
@@ -84,7 +84,7 @@ export default function CGU() {
           <h2>1. Objet</h2>
           <p>
             Les présentes Conditions Générales d’Utilisation et de Vente (ci-après les «&nbsp;Conditions&nbsp;») régissent
-            l’accès et l’utilisation de l’application YAPUKA éditée par VISI’BOOST («&nbsp;l’Éditeur&nbsp;», «&nbsp;nous&nbsp;», «&nbsp;notre&nbsp;»),
+            l’accès et l’utilisation de l’application YAPUKA éditée par Clario Labs («&nbsp;l’Éditeur&nbsp;», «&nbsp;nous&nbsp;», «&nbsp;notre&nbsp;»),
             ainsi que les services proposés sur le site <strong>yapuka.app</strong> et via les applications mobiles associées.
           </p>
           <p>
@@ -122,7 +122,7 @@ export default function CGU() {
             est responsable de la confidentialité de ses identifiants et des activités réalisées sous son compte.
           </p>
           <p>
-            VISI’BOOST se réserve le droit de suspendre tout compte en cas d’utilisation frauduleuse, abusive ou contraire aux
+            Clario Labs se réserve le droit de suspendre tout compte en cas d’utilisation frauduleuse, abusive ou contraire aux
             présentes Conditions.
           </p>
         </section>
@@ -144,14 +144,14 @@ export default function CGU() {
           <h3>5.2 Paiement</h3>
           <p>
             Le paiement est géré exclusivement via l’App Store (Apple In-App Purchase). Aucun paiement ne transite directement
-            sur le site ou les serveurs de VISI’BOOST.
+            sur le site ou les serveurs de Clario Labs.
           </p>
 
           <h3>5.3 Renouvellement &amp; Annulation</h3>
           <ul>
             <li>Les abonnements se renouvellent automatiquement à la fin de chaque période.</li>
             <li>L’annulation peut être effectuée à tout moment via les paramètres Apple ID &gt; Abonnements.</li>
-            <li>Aucune gestion d’abonnement n’est effectuée par VISI’BOOST.</li>
+            <li>Aucune gestion d’abonnement n’est effectuée par Clario Labs.</li>
           </ul>
 
           <h3>5.4 Droit de rétractation</h3>
@@ -175,7 +175,7 @@ export default function CGU() {
           <h2>7. Contenu utilisateur</h2>
           <p>
             Les recettes importées (liens sociaux ou manuscrites) demeurent la propriété de leurs auteurs respectifs. L’utilisateur
-            conserve la propriété de son contenu manuscrit ou importé, mais accorde à VISI’BOOST une licence technique limitée
+            conserve la propriété de son contenu manuscrit ou importé, mais accorde à Clario Labs une licence technique limitée
             pour stocker, traiter et afficher ses données dans l’application.
           </p>
           <p>YAPUKA ne revend ni ne redistribue les données utilisateur à des tiers.</p>
@@ -184,7 +184,7 @@ export default function CGU() {
         <section id="data" className="prose prose-orange max-w-none mt-10">
           <h2>8. Données personnelles et confidentialité</h2>
           <p>
-            VISI’BOOST collecte uniquement les données nécessaires au bon fonctionnement du service (identifiants, recettes,
+            Clario Labs collecte uniquement les données nécessaires au bon fonctionnement du service (identifiants, recettes,
             préférences). Les données ne sont jamais revendues ni utilisées à des fins publicitaires. L’application peut utiliser
             des modèles d’IA et d’OCR internes pour extraire les ingrédients et les étapes des recettes importées.
           </p>
@@ -200,8 +200,8 @@ export default function CGU() {
         <section id="resp" className="prose prose-orange max-w-none mt-10">
           <h2>9. Responsabilité</h2>
           <p>
-            VISI’BOOST fournit le service «&nbsp;en l’état&nbsp;». Nous ne garantissons pas que le service sera exempt d’erreurs
-            ou d’interruptions temporaires. VISI’BOOST ne pourra être tenu responsable d’un dommage indirect ou d’une perte liée
+            Clario Labs fournit le service «&nbsp;en l’état&nbsp;». Nous ne garantissons pas que le service sera exempt d’erreurs
+            ou d’interruptions temporaires. Clario Labs ne pourra être tenu responsable d’un dommage indirect ou d’une perte liée
             à l’utilisation de YAPUKA.
           </p>
         </section>
@@ -210,7 +210,7 @@ export default function CGU() {
           <h2>10. Propriété intellectuelle</h2>
           <p>
             Tous les éléments constitutifs du service (nom, logo, design, texte, code, visuels, structure de données, etc.)
-            sont la propriété exclusive de VISI’BOOST. Toute reproduction, représentation, modification ou distribution sans
+            sont la propriété exclusive de Clario Labs. Toute reproduction, représentation, modification ou distribution sans
             autorisation écrite est strictement interdite.
           </p>
         </section>
@@ -220,7 +220,7 @@ export default function CGU() {
           <p>
             L’utilisateur peut supprimer son compte à tout moment depuis l’application ou en écrivant à&nbsp;
             <a href="mailto:contact@yapluka.app" className="underline">contact@yapluka.app</a>.
-            VISI’BOOST se réserve le droit de suspendre ou de supprimer un compte en cas de non-respect des présentes Conditions.
+            Clario Labs se réserve le droit de suspendre ou de supprimer un compte en cas de non-respect des présentes Conditions.
           </p>
         </section>
 
@@ -228,7 +228,7 @@ export default function CGU() {
           <h2>12. Intégrations tierces</h2>
           <p>
             YAPUKA permet d’importer du contenu depuis des services tiers (Instagram, TikTok, YouTube, Facebook). Ces intégrations
-            nécessitent le respect des Conditions d’utilisation de chaque plateforme. VISI’BOOST n’est pas affilié ni approuvé
+            nécessitent le respect des Conditions d’utilisation de chaque plateforme. Clario Labs n’est pas affilié ni approuvé
             par ces services tiers.
           </p>
         </section>
@@ -248,7 +248,7 @@ export default function CGU() {
             <br />
             📩 <a href="mailto:contact@yapluka.app" className="underline">contact@yapluka.app</a>
             <br />
-            📍 Éditeur : VISI’BOOST, France.
+            📍 Éditeur : Clario Labs, France.
           </p>
         </section>
       </div>
