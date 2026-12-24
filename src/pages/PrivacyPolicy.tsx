@@ -8,7 +8,7 @@ export default function PrivacyPolicy() {
     <PageLegale
       langue="en"
       titre="Privacy policy"
-      miseAJour="Last updated: 23 December 2026. It covers the Yapluka app, including version 2.0, and the yapluka.app website."
+      miseAJour="Last updated: 24 December 2026. It covers the Yapluka app, including version 2.0, and the yapluka.app website."
       retour="Back to home"
       autreLangue={{ href: "/confidentialite", libelle: "Lire en français" }}
       resume={{
@@ -39,6 +39,7 @@ export default function PrivacyPolicy() {
               <><strong>Your subscription</strong>: plan, dates, status and Apple transaction number. We never have access to your bank card.</>,
               <><strong>How you use the app</strong>: screens opened, actions, app and system version, language and time zone. This is linked to your technical identifier.</>,
               <><strong>A fingerprint of your IP address</strong>, when the app registers your phone or links your account. It is used to block abuse and does not let us read the address. It is no longer used after one day.</>,
+              <><strong>Crash information</strong>, if the app stops because of an error: the technical error message, sent to Expo the next time you open the app, and what Meta's tool records on its side. We do not link it to you.</>,
               <><strong>A notification token</strong>, if you accept notifications.</>,
               <><strong>Your messages</strong>, when you write to us from the app, with your email if you give it.</>,
               <><strong>Where your install came from</strong>, if you came from one of our ads.</>,
@@ -72,7 +73,7 @@ export default function PrivacyPolicy() {
                 ["Apple", "Payments, notifications, Sign in with Apple if you choose it, origin of installs coming from Apple Ads", "European Union and United States"],
                 ["Google", "Sign in with Google, if you choose it", "European Union and United States"],
                 ["Meta and TikTok", "Measuring our ads (section 5)", "European Union and other countries"],
-                ["Expo", "App updates", "United States"],
+                ["Expo", "App updates, and technical error message after a crash", "United States"],
                 ["Vercel and Google Fonts", "Hosting and fonts for this website", "European Union and United States"],
               ]} />
               <p>When data leaves the European Union, the transfer relies on the mechanisms provided for by the GDPR, such as standard contractual clauses. Write to us to find out more.</p>
@@ -85,7 +86,7 @@ export default function PrivacyPolicy() {
             <>
               <p>Yapluka shows no ads. But we do advertise on Instagram, Facebook and TikTok, and we want to know whether those ads are useful. Since version 2.0, the app contains Meta's and TikTok's tools for this purpose.</p>
               <Liste points={[
-                <><strong>What they receive:</strong> app install and opening, display of the subscription page, end of the welcome steps, start of a trial, and subscription (plan, price, and transaction number for Meta), along with technical information such as IP address and device model.</>,
+                <><strong>What they receive:</strong> app install and opening, display of the subscription page, end of the welcome steps, start of a trial, and subscription (plan, price, and transaction number for Meta), along with technical information such as IP address and device model. Meta's tool may also record crash information.</>,
                 <><strong>What they do not receive from us:</strong> your recipes, meal plan, shopping list, first name or email.</>,
                 <><strong>If you decline tracking when iOS asks:</strong> they cannot access your iPhone's advertising identifier. They still receive the events above, for overall statistics.</>,
                 <><strong>To stop everything:</strong> Profile › Settings › Preferences › Ad measurement. Meta stops straight away, TikTok the next time you open the app at the latest.</>,

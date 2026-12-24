@@ -9,7 +9,7 @@ export default function Confidentialite() {
     <PageLegale
       langue="fr"
       titre="Politique de confidentialité"
-      miseAJour="Dernière mise à jour : 23 décembre 2026. Elle couvre l'application Yapluka, version 2.0 comprise, et le site yapluka.app."
+      miseAJour="Dernière mise à jour : 24 décembre 2026. Elle couvre l'application Yapluka, version 2.0 comprise, et le site yapluka.app."
       retour="Retour à l'accueil"
       autreLangue={{ href: "/privacy-policy", libelle: "Read in English" }}
       resume={{
@@ -40,6 +40,7 @@ export default function Confidentialite() {
               <><strong>Ton abonnement</strong> : formule, dates, état et numéro de transaction Apple. Nous n'avons jamais accès à ta carte bancaire.</>,
               <><strong>Ton usage de l'app</strong> : écrans ouverts, actions, version de l'app et du système, langue et fuseau horaire. Ces informations sont reliées à ton identifiant technique.</>,
               <><strong>Une empreinte de ton adresse IP</strong>, quand l'app déclare ton téléphone ou relie ton compte. Elle sert à bloquer les abus et ne permet pas de lire l'adresse. Elle ne sert plus après un jour.</>,
+              <><strong>Des informations sur les plantages</strong>, si l'app s'arrête à cause d'une erreur : le message d'erreur technique, envoyé à Expo à l'ouverture suivante, et ce que l'outil de Meta relève de son côté. Nous ne les relions pas à toi.</>,
               <><strong>Un jeton de notification</strong>, si tu acceptes les notifications.</>,
               <><strong>Tes messages</strong>, quand tu nous écris depuis l'app, avec ton email si tu le donnes.</>,
               <><strong>L'origine de ton installation</strong>, si tu viens d'une de nos publicités.</>,
@@ -73,7 +74,7 @@ export default function Confidentialite() {
                 ["Apple", "Paiements, notifications, connexion avec Apple si tu la choisis, origine des installations venues d'Apple Ads", "Union européenne et États-Unis"],
                 ["Google", "Connexion avec Google, si tu la choisis", "Union européenne et États-Unis"],
                 ["Meta et TikTok", "Mesure de nos publicités (section 5)", "Union européenne et autres pays"],
-                ["Expo", "Mises à jour de l'app", "États-Unis"],
+                ["Expo", "Mises à jour de l'app, et message d'erreur technique après un plantage", "États-Unis"],
                 ["Vercel et Google Fonts", "Hébergement et polices de ce site", "Union européenne et États-Unis"],
               ]} />
               <p>Quand des données sortent de l'Union européenne, le transfert s'appuie sur les mécanismes prévus par le RGPD, comme les clauses contractuelles types. Écris-nous pour en savoir plus.</p>
@@ -86,7 +87,7 @@ export default function Confidentialite() {
             <>
               <p>Yapluka n'affiche aucune publicité. Mais nous en faisons sur Instagram, Facebook et TikTok, et nous voulons savoir si elles servent. Depuis la version 2.0, l'app contient pour cela les outils de Meta et de TikTok.</p>
               <Liste points={[
-                <><strong>Ce qu'ils reçoivent :</strong> l'installation et l'ouverture de l'app, l'affichage de la page d'abonnement, la fin de l'accueil, le début d'un essai et l'abonnement (formule, prix, et numéro de transaction pour Meta), avec des informations techniques comme l'adresse IP et le modèle de l'appareil.</>,
+                <><strong>Ce qu'ils reçoivent :</strong> l'installation et l'ouverture de l'app, l'affichage de la page d'abonnement, la fin de l'accueil, le début d'un essai et l'abonnement (formule, prix, et numéro de transaction pour Meta), avec des informations techniques comme l'adresse IP et le modèle de l'appareil. L'outil de Meta peut aussi relever des informations sur les plantages.</>,
                 <><strong>Ce qu'ils ne reçoivent pas de nous :</strong> tes recettes, ton planning, tes courses, ton prénom, ton email.</>,
                 <><strong>Si tu refuses le suivi demandé par iOS :</strong> ils n'ont pas accès à l'identifiant publicitaire de ton iPhone. Ils reçoivent encore les événements ci-dessus, pour des statistiques globales.</>,
                 <><strong>Pour tout arrêter :</strong> Profil › Paramètres › Préférences › Mesure des publicités. Meta s'arrête aussitôt, TikTok au plus tard à la prochaine ouverture de l'app.</>,
